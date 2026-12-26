@@ -1,0 +1,6 @@
+.movie-grid { align-items: start; }
+.movie.movie-poster { margin: 0; padding: 0; display: block; aspect-ratio: auto; background: var(--paper); color: var(--ink); border: 1px solid var(--line); }
+.movie-poster img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: contain; background: var(--paper); }
+.movie-poster figcaption { padding: 10px 12px; font-size: 12px; line-height: 1.4; }
+
+.movie-poster img[src*='dune-trilogy'] { object-fit: cover; object-position: center bottom; }
