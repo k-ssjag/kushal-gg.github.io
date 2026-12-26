@@ -78,3 +78,21 @@ header .brand-logo{width:48px;height:60px;border-radius:4px;object-fit:cover;obj
 .theme-toggle:hover{color:var(--accent);border-color:var(--accent)}
 .theme-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 header nav{align-items:center}
+
+@media(max-width:850px){
+  .home-page .hero{display:flex;flex-direction:column;gap:0}
+  .home-page .hero>div:first-child{display:contents}
+  .home-page .hero .eyebrow{order:0}
+  .home-page .hero h1{order:1}
+  .home-page .hero .portrait{order:2;margin:0 0 18px;width:min(240px,100%)}
+  .home-page .hero .resume-action{order:3}
+  .home-page .hero .about-story-title{order:4;width:100%}
+  .home-page .hero .about-copy{order:5}
+}
+
+body > header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg);
+}

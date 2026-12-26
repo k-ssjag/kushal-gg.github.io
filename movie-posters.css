@@ -4,3 +4,7 @@
 .movie-poster figcaption { padding: 10px 12px; font-size: 12px; line-height: 1.4; }
 
 .movie-poster img[src*='dune-trilogy'] { object-fit: cover; object-position: center bottom; }
+
+@media (max-width: 650px) {
+  .movie-grid { grid-template-columns: minmax(0, 1fr); }
+}
